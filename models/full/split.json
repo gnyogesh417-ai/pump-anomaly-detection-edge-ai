@@ -1,0 +1,28 @@
+{
+  "train": [
+    "valve1/9.csv",
+    "valve1/3.csv",
+    "valve1/8.csv",
+    "valve1/15.csv",
+    "valve1/6.csv",
+    "valve1/4.csv",
+    "valve1/14.csv",
+    "valve2/3.csv",
+    "valve1/11.csv",
+    "valve1/0.csv",
+    "valve2/0.csv",
+    "valve1/13.csv"
+  ],
+  "val": [
+    "valve1/5.csv",
+    "valve2/2.csv",
+    "valve1/10.csv",
+    "valve1/12.csv"
+  ],
+  "test": [
+    "valve2/1.csv",
+    "valve1/1.csv",
+    "valve1/7.csv",
+    "valve1/2.csv"
+  ]
+}

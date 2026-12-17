@@ -1,0 +1,3 @@
+model,precision,recall,f1,roc_auc,false_alarm_episodes,normal_rows,normal_hours
+AutoencoderEnsemble,0.0,0.0,0.0,0.5316643709289567,0,2900,0.8055555555555556
+IsolationForest,0.0,0.0,0.0,0.45194032638386294,0,2900,0.8055555555555556

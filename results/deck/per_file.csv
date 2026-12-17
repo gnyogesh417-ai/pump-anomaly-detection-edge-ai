@@ -1,0 +1,5 @@
+file,rows,anomaly_rows,pct_anomaly_alarm_active,false_alarm_starts,if_pct_anomaly_alarm_active,if_false_alarm_starts
+valve2/1.csv,1063,333,0.0,0,0.0,0
+valve1/1.csv,1145,402,0.0,0,0.0,0
+valve1/7.csv,1094,405,0.0,0,0.0,0
+valve1/2.csv,1075,337,0.0,0,0.0,0

@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pump Motor Edge-AI Anomaly Monitor</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --panel: #121c2e;
+      --panel-border: #23324d;
+      --text: #e5edf8;
+      --muted: #8fa3c4;
+      --normal: #22c55e;
+      --warning: #f59e0b;
+      --anomaly: #ef4444;
+      --accent: #38bdf8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: 12px;
+      padding: 16px 20px;
+    }
+
+    .title-block h1 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+    }
+
+    .title-block p {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .file-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #1b2942;
+      border: 1px solid #31476e;
+      border-radius: 8px;
+      padding: 8px 12px;
+      font-size: 0.88rem;
+      cursor: pointer;
+    }
+
+    .file-label:hover {
+      border-color: var(--accent);
+    }
+
+    input[type="file"] {
+      display: none;
+    }
+
+    button, select {
+      background: #1b2942;
+      color: var(--text);
+      border: 1px solid #31476e;
+      border-radius: 8px;
+      padding: 8px 14px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    button:hover:not(:disabled), select:hover {
+      border-color: var(--accent);
+    }
+
+    button.primary {
+      background: #0284c7;
+      border-color: #38bdf8;
+      color: #ffffff;
+    }
+
+    button:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .alert-banner {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      background: rgba(239, 68, 68, 0.18);
+      border: 2px solid var(--anomaly);
+      color: #fecaca;
+      border-radius: 12px;
+      padding: 14px 20px;
+      font-weight: 700;
+      animation: pulse 1.1s infinite alternate;
+    }
+
+    .alert-banner.active {
+      display: flex;
+    }
+
+    @keyframes pulse {
+      from { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.35); }
+      to   { box-shadow: 0 0 18px 2px rgba(239, 68, 68, 0.55); }
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 16px;
+    }
+
+    @media (max-width: 860px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--panel-border);
+      border-radius: 12px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .card h2 {
+      font-size: 0.95rem;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .gauge-wrap {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+    }
+
+    svg.gauge {
+      width: 240px;
+      height: 150px;
+      overflow: visible;
+    }
+
+    .gauge-score {
+      font-size: 2.3rem;
+      font-weight: 800;
+      fill: var(--text);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .gauge-unit {
+      font-size: 0.85rem;
+      fill: var(--muted);
+    }
+
+    .status-badge {
+      display: inline-block;
+      padding: 6px 18px;
+      border-radius: 999px;
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      background: rgba(143, 163, 196, 0.16);
+      color: var(--muted);
+      border: 1px solid currentColor;
+    }
+
+    .status-badge.Normal {
+      background: rgba(34, 197, 94, 0.16);
+      color: var(--normal);
+    }
+
+    .status-badge.Warning {
+      background: rgba(245, 158, 11, 0.18);
+      color: var(--warning);
+    }
+
+    .status-badge.Anomaly {
+      background: rgba(239, 68, 68, 0.2);
+      color: var(--anomaly);
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      width: 100%;
+    }
+
+    .stat-box {
+      background: #0e1626;
+      border: 1px solid var(--panel-border);
+      border-radius: 8px;
+      padding: 8px 10px;
+    }
+
+    .stat-label {
+      font-size: 0.72rem;
+      color: var(--muted);
+      text-transform: uppercase;
+    }
+
+    .stat-value {
+      font-size: 1rem;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .chart-box {
+      position: relative;
+      width: 100%;
+      height: 320px;
+    }
+
+    canvas#scoreChart {
+      width: 100%;
+      height: 100%;
+      display: block;
+      border-radius: 8px;
+      background: #0e1626;
+      border: 1px solid var(--panel-border);
+    }
+
+    .scrubber-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .scrubber-row input[type="range"] {
+      flex: 1;
+      accent-color: var(--accent);
+    }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .legend-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .swatch {
+      width: 12px;
+      height: 12px;
+      border-radius: 3px;
+      display: inline-block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="title-block">
+        <h1>Household Water Pump Edge-AI Anomaly Monitor</h1>
+        <p id="fileInfo">Load a simulation log CSV (index, score, band, alert, true_label) to begin.</p>
+      </div>
+      <div class="controls">
+        <label class="file-label" for="csvInput">
+          <span>Choose CSV Log</span>
+          <input type="file" id="csvInput" accept=".csv,text/csv" />
+        </label>
+        <button id="playBtn" class="primary" disabled>Play</button>
+        <button id="stepBtn" disabled>Step +1</button>
+        <button id="resetBtn" disabled>Reset</button>
+        <select id="speedSelect" title="Replay speed">
+          <option value="1000">1x (1 Hz)</option>
+          <option value="200">5x</option>
+          <option value="50" selected>20x</option>
+          <option value="10">100x</option>
+        </select>
+      </div>
+    </header>
+
+    <div id="alertBanner" class="alert-banner" role="alert">
+      <span>ALERT: Sustained Anomaly Detected (K consecutive readings exceeded 70%)</span>
+      <span id="alertDetail">Index --</span>
+    </div>
+
+    <div class="grid">
+      <section class="card">
+        <h2>Live Risk Gauge</h2>
+        <div class="gauge-wrap">
+          <svg class="gauge" viewBox="0 0 240 150" aria-label="Anomaly score gauge">
+            <!-- Background track semicircle: radius 90, center (120, 125) -->
+            <path d="M 30 125 A 90 90 0 0 1 210 125"
+                  fill="none" stroke="#1e293b" stroke-width="18" stroke-linecap="round" />
+            <path id="gaugeArc"
+                  d="M 30 125 A 90 90 0 0 1 210 125"
+                  fill="none" stroke="#22c55e" stroke-width="18" stroke-linecap="round"
+                  stroke-dasharray="282.74" stroke-dashoffset="282.74" />
+            <text id="gaugeScoreText" x="120" y="108" text-anchor="middle" class="gauge-score">0.0%</text>
+            <text x="120" y="130" text-anchor="middle" class="gauge-unit">Anomaly Score (0-100%)</text>
+          </svg>
+          <div id="statusBadge" class="status-badge">Waiting</div>
+        </div>
+
+        <div class="meta-grid">
+          <div class="stat-box">
+            <div class="stat-label">Reading Index</div>
+            <div id="statIndex" class="stat-value">--</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">True Label</div>
+            <div id="statTrueLabel" class="stat-value">--</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Normal / Warn / Anom</div>
+            <div id="statCounts" class="stat-value">0 / 0 / 0</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-label">Alerts Triggered</div>
+            <div id="statAlerts" class="stat-value">0</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Score vs. Time</h2>
+        <div class="chart-box">
+          <canvas id="scoreChart"></canvas>
+        </div>
+        <div class="scrubber-row">
+          <span>Progress:</span>
+          <input type="range" id="scrubber" min="0" max="0" value="0" disabled />
+          <span id="progressText">0 / 0</span>
+        </div>
+        <div class="legend">
+          <span class="legend-item"><span class="swatch" style="background: rgba(34,197,94,0.35);"></span>Normal (0-30%)</span>
+          <span class="legend-item"><span class="swatch" style="background: rgba(245,158,11,0.35);"></span>Warning (31-70%)</span>
+          <span class="legend-item"><span class="swatch" style="background: rgba(239,68,68,0.35);"></span>Anomaly (71-100%)</span>
+          <span class="legend-item"><span class="swatch" style="background: #38bdf8;"></span>Score (%)</span>
+          <span class="legend-item"><span class="swatch" style="background: rgba(239,68,68,0.75);"></span>True Anomaly Span</span>
+          <span class="legend-item"><span class="swatch" style="background: #f43f5e;"></span>Alert Active</span>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const ARC_LENGTH = Math.PI * 90; // 282.743
+
+      const csvInput = document.getElementById("csvInput");
+      const playBtn = document.getElementById("playBtn");
+      const stepBtn = document.getElementById("stepBtn");
+      const resetBtn = document.getElementById("resetBtn");
+      const speedSelect = document.getElementById("speedSelect");
+      const scrubber = document.getElementById("scrubber");
+
+      const fileInfo = document.getElementById("fileInfo");
+      const alertBanner = document.getElementById("alertBanner");
+      const alertDetail = document.getElementById("alertDetail");
+      const gaugeArc = document.getElementById("gaugeArc");
+      const gaugeScoreText = document.getElementById("gaugeScoreText");
+      const statusBadge = document.getElementById("statusBadge");
+      const statIndex = document.getElementById("statIndex");
+      const statTrueLabel = document.getElementById("statTrueLabel");
+      const statCounts = document.getElementById("statCounts");
+      const statAlerts = document.getElementById("statAlerts");
+      const progressText = document.getElementById("progressText");
+      const canvas = document.getElementById("scoreChart");
+      const ctx = canvas.getContext("2d");
+
+      let rows = [];
+      let cursor = -1;
+      let timerId = null;
+
+      function bandColor(band) {
+        if (band === "Anomaly") return "#ef4444";
+        if (band === "Warning") return "#f59e0b";
+        return "#22c55e";
+      }
+
+      function parseCsv(text) {
+        const lines = text.trim().split(/\r?\n/).filter((l) => l.trim().length > 0);
+        if (lines.length < 2) {
+          throw new Error("CSV must include a header row and at least one data row.");
+        }
+        const headers = lines[0].split(",").map((h) => h.trim().toLowerCase());
+        const idxMap = {
+          index: headers.indexOf("index"),
+          score: headers.indexOf("score"),
+          band: headers.indexOf("band"),
+          alert: headers.indexOf("alert"),
+          true_label: headers.indexOf("true_label"),
+        };
+        if (Object.values(idxMap).some((v) => v === -1)) {
+          throw new Error("Expected columns: index, score, band, alert, true_label.");
+        }
+
+        const parsed = [];
+        for (let i = 1; i < lines.length; i++) {
+          const cols = lines[i].split(",").map((c) => c.trim());
+          if (cols.length < 5) continue;
+          const alertRaw = cols[idxMap.alert].toLowerCase();
+          parsed.push({
+            index: Number(cols[idxMap.index]),
+            score: Math.max(0, Math.min(100, Number(cols[idxMap.score]))),
+            band: cols[idxMap.band],
+            alert: alertRaw === "1" || alertRaw === "true",
+            trueLabel: Number(cols[idxMap.true_label]),
+          });
+        }
+        return parsed;
+      }
+
+      function stopPlayback() {
+        if (timerId !== null) {
+          clearInterval(timerId);
+          timerId = null;
+        }
+        playBtn.textContent = "Play";
+      }
+
+      function startPlayback() {
+        if (rows.length === 0) return;
+        if (cursor >= rows.length - 1) {
+          cursor = -1;
+        }
+        stopPlayback();
+        const intervalMs = Number(speedSelect.value);
+        playBtn.textContent = "Pause";
+        timerId = setInterval(() => {
+          if (cursor < rows.length - 1) {
+            cursor += 1;
+            renderState();
+          } else {
+            stopPlayback();
+          }
+        }, intervalMs);
+      }
+
+      function updateGauge(score, band) {
+        const clamped = Math.max(0, Math.min(100, score));
+        const offset = ARC_LENGTH * (1 - clamped / 100);
+        gaugeArc.style.strokeDashoffset = offset.toFixed(2);
+        gaugeArc.style.stroke = bandColor(band);
+        gaugeScoreText.textContent = `${clamped.toFixed(1)}%`;
+
+        statusBadge.textContent = band;
+        statusBadge.className = `status-badge ${band}`;
+      }
+
+      function drawChart() {
+        const dpr = window.devicePixelRatio || 1;
+        const rect = canvas.getBoundingClientRect();
+        canvas.width = Math.max(300, Math.floor(rect.width * dpr));
+        canvas.height = Math.max(200, Math.floor(rect.height * dpr));
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        const w = rect.width;
+        const h = rect.height;
+        const padL = 42;
+        const padR = 14;
+        const padT = 14;
+        const padB = 28;
+        const plotW = w - padL - padR;
+        const plotH = h - padT - padB;
+
+        ctx.clearRect(0, 0, w, h);
+
+        const yForScore = (s) => padT + plotH * (1 - s / 100);
+
+        // Shaded Normal (0-30), Warning (30-70), Anomaly (70-100) bands
+        ctx.fillStyle = "rgba(34, 197, 94, 0.12)";
+        ctx.fillRect(padL, yForScore(30), plotW, yForScore(0) - yForScore(30));
+
+        ctx.fillStyle = "rgba(245, 158, 11, 0.13)";
+        ctx.fillRect(padL, yForScore(70), plotW, yForScore(30) - yForScore(70));
+
+        ctx.fillStyle = "rgba(239, 68, 68, 0.12)";
+        ctx.fillRect(padL, yForScore(100), plotW, yForScore(70) - yForScore(100));
+
+        // Threshold lines at 30 and 70
+        ctx.save();
+        ctx.setLineDash([5, 4]);
+        ctx.lineWidth = 1;
+        ctx.strokeStyle = "rgba(34, 197, 94, 0.65)";
+        ctx.beginPath();
+        ctx.moveTo(padL, yForScore(30));
+        ctx.lineTo(padL + plotW, yForScore(30));
+        ctx.stroke();
+
+        ctx.strokeStyle = "rgba(239, 68, 68, 0.65)";
+        ctx.beginPath();
+        ctx.moveTo(padL, yForScore(70));
+        ctx.lineTo(padL + plotW, yForScore(70));
+        ctx.stroke();
+        ctx.restore();
+
+        // Y-axis ticks
+        ctx.fillStyle = "#8fa3c4";
+        ctx.font = "11px system-ui, sans-serif";
+        ctx.textAlign = "right";
+        ctx.textBaseline = "middle";
+        [0, 30, 70, 100].forEach((tick) => {
+          ctx.fillText(`${tick}%`, padL - 6, yForScore(tick));
+        });
+
+        if (rows.length === 0 || cursor < 0) {
+          ctx.fillStyle = "#8fa3c4";
+          ctx.textAlign = "center";
+          ctx.fillText("Load CSV and press Play to replay stream", padL + plotW / 2, padT + plotH / 2);
+          return;
+        }
+
+        const nTotal = Math.max(2, rows.length);
+        const xForIdx = (i) => padL + (i / (nTotal - 1)) * plotW;
+
+        // True anomaly vertical highlight bars across visible range
+        const sliceEnd = cursor + 1;
+        const barW = Math.max(1.5, plotW / nTotal);
+        for (let i = 0; i < sliceEnd; i++) {
+          if (rows[i].trueLabel === 1) {
+            ctx.fillStyle = "rgba(239, 68, 68, 0.16)";
+            ctx.fillRect(xForIdx(i), padT, barW, plotH);
+          }
+          if (rows[i].alert) {
+            ctx.fillStyle = "#f43f5e";
+            ctx.fillRect(xForIdx(i), padT + plotH - 5, Math.max(2, barW), 5);
+          }
+        }
+
+        // Score line up to current cursor
+        ctx.strokeStyle = "#38bdf8";
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        for (let i = 0; i < sliceEnd; i++) {
+          const x = xForIdx(i);
+          const y = yForScore(rows[i].score);
+          if (i === 0) ctx.moveTo(x, y);
+          else ctx.lineTo(x, y);
+        }
+        ctx.stroke();
+
+        // Current reading marker
+        const cur = rows[cursor];
+        ctx.fillStyle = bandColor(cur.band);
+        ctx.beginPath();
+        ctx.arc(xForIdx(cursor), yForScore(cur.score), 4.5, 0, Math.PI * 2);
+        ctx.fill();
+
+        // X-axis label
+        ctx.fillStyle = "#8fa3c4";
+        ctx.textAlign = "center";
+        ctx.textBaseline = "top";
+        ctx.fillText(
+          `Reading ${rows[0].index} .. ${cur.index} (of ${rows[rows.length - 1].index})`,
+          padL + plotW / 2,
+          padT + plotH + 8
+        );
+      }
+
+      function renderState() {
+        if (rows.length === 0 || cursor < 0) {
+          updateGauge(0, "Normal");
+          statusBadge.textContent = "Ready";
+          statusBadge.className = "status-badge";
+          alertBanner.classList.remove("active");
+          statIndex.textContent = "--";
+          statTrueLabel.textContent = "--";
+          statCounts.textContent = "0 / 0 / 0";
+          statAlerts.textContent = "0";
+          progressText.textContent = `0 / ${rows.length}`;
+          scrubber.value = 0;
+          drawChart();
+          return;
+        }
+
+        const cur = rows[cursor];
+        updateGauge(cur.score, cur.band);
+
+        if (cur.alert) {
+          alertBanner.classList.add("active");
+          alertDetail.textContent = `Index ${cur.index} | Score ${cur.score.toFixed(1)}%`;
+        } else {
+          alertBanner.classList.remove("active");
+        }
+
+        let nNorm = 0, nWarn = 0, nAnom = 0, nAlerts = 0;
+        for (let i = 0; i <= cursor; i++) {
+          if (rows[i].band === "Normal") nNorm++;
+          else if (rows[i].band === "Warning") nWarn++;
+          else if (rows[i].band === "Anomaly") nAnom++;
+          if (rows[i].alert) nAlerts++;
+        }
+
+        statIndex.textContent = String(cur.index);
+        statTrueLabel.textContent = cur.trueLabel === 1 ? "Anomaly (1)" : "Normal (0)";
+        statCounts.textContent = `${nNorm} / ${nWarn} / ${nAnom}`;
+        statAlerts.textContent = String(nAlerts);
+        scrubber.value = cursor;
+        progressText.textContent = `${cursor + 1} / ${rows.length}`;
+
+        drawChart();
+      }
+
+      csvInput.addEventListener("change", (evt) => {
+        const file = evt.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          try {
+            stopPlayback();
+            rows = parseCsv(String(reader.result));
+            cursor = 0;
+            scrubber.min = 0;
+            scrubber.max = Math.max(0, rows.length - 1);
+            scrubber.disabled = false;
+            playBtn.disabled = false;
+            stepBtn.disabled = false;
+            resetBtn.disabled = false;
+            fileInfo.textContent = `Loaded ${file.name} (${rows.length} readings)`;
+            renderState();
+          } catch (err) {
+            fileInfo.textContent = `Error: ${err.message}`;
+          }
+        };
+        reader.readAsText(file);
+      });
+
+      playBtn.addEventListener("click", () => {
+        if (timerId !== null) stopPlayback();
+        else startPlayback();
+      });
+
+      stepBtn.addEventListener("click", () => {
+        stopPlayback();
+        if (cursor < rows.length - 1) {
+          cursor += 1;
+          renderState();
+        }
+      });
+
+      resetBtn.addEventListener("click", () => {
+        stopPlayback();
+        cursor = rows.length > 0 ? 0 : -1;
+        renderState();
+      });
+
+      speedSelect.addEventListener("change", () => {
+        if (timerId !== null) startPlayback();
+      });
+
+      scrubber.addEventListener("input", () => {
+        stopPlayback();
+        cursor = Number(scrubber.value);
+        renderState();
+      });
+
+      window.addEventListener("resize", drawChart);
+      renderState();
+    })();
+  </script>
+</body>
+</html>
