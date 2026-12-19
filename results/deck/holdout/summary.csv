@@ -1,0 +1,5 @@
+file,rows,anomaly_rows,first_anomaly_index,first_alert_index,detection_delay_s,pct_anomaly_alarm_active,false_alarm_episodes
+valve2/1.csv,1063,333,560,missed,missed,0.0,0
+valve1/1.csv,1145,402,572,missed,missed,0.0,0
+valve1/7.csv,1094,405,578,missed,missed,0.0,0
+valve1/2.csv,1075,337,566,missed,missed,0.0,0

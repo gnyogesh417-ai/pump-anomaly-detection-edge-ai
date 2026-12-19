@@ -1,0 +1,16 @@
+scenario,severity,n_runs,detection_rate,within_60s_rate,median_delay_s,worst_delay_s,fa_episodes_total,fa_per_normal_hour,alert_clears_rate
+overload,mild,20,0.0,0.0,missed,missed,0,0.0,n/a
+overload,moderate,20,0.0,0.0,missed,missed,0,0.0,n/a
+overload,severe,20,0.0,0.0,missed,missed,0,0.0,n/a
+dry_run,mild,20,0.0,0.0,missed,missed,0,0.0,n/a
+dry_run,moderate,20,0.0,0.0,missed,missed,0,0.0,n/a
+dry_run,severe,20,0.0,0.0,missed,missed,0,0.0,n/a
+overheating,mild,20,0.0,0.0,missed,missed,0,0.0,n/a
+overheating,moderate,20,0.0,0.0,missed,missed,0,0.0,n/a
+overheating,severe,20,0.0,0.0,missed,missed,0,0.0,n/a
+excess_vibration,mild,20,0.0,0.0,missed,missed,0,0.0,n/a
+excess_vibration,moderate,20,0.0,0.0,missed,missed,0,0.0,n/a
+excess_vibration,severe,20,1.0,0.25,62.5,100.0,0,0.0,1.0
+sensor_glitch,control,20,n/a,n/a,n/a,n/a,0,0.0,n/a
+slow_drift,control,20,n/a,n/a,n/a,n/a,0,0.0,n/a
+normal_baseline,control,20,n/a,n/a,n/a,n/a,0,0.0,n/a

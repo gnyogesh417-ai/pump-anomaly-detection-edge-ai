@@ -1,0 +1,301 @@
+scenario,severity,seed,file,fault_start,fault_end,description
+overload,mild,0,data/test/scenarios/overload_mild_seed00.csv,300,700,"Overload (mild): Current +10%, Acc1 +5%, Temp +1.0C, Flow -3%"
+overload,mild,1,data/test/scenarios/overload_mild_seed01.csv,300,700,"Overload (mild): Current +10%, Acc1 +5%, Temp +1.0C, Flow -3%"
+overload,mild,2,data/test/scenarios/overload_mild_seed02.csv,300,700,"Overload (mild): Current +10%, Acc1 +5%, Temp +1.0C, Flow -3%"
+overload,mild,3,data/test/scenarios/overload_mild_seed03.csv,300,700,"Overload (mild): Current +10%, Acc1 +5%, Temp +1.0C, Flow -3%"
+overload,mild,4,data/test/scenarios/overload_mild_seed04.csv,300,700,"Overload (mild): Current +10%, Acc1 +5%, Temp +1.0C, Flow -3%"
+overload,mild,5,data/test/scenarios/overload_mild_seed05.csv,300,700,"Overload (mild): Current +10%, Acc1 +5%, Temp +1.0C, Flow -3%"
+overload,mild,6,data/test/scenarios/overload_mild_seed06.csv,300,700,"Overload (mild): Current +10%, Acc1 +5%, Temp +1.0C, Flow -3%"
+overload,mild,7,data/test/scenarios/overload_mild_seed07.csv,300,700,"Overload (mild): Current +10%, Acc1 +5%, Temp +1.0C, Flow -3%"
+overload,mild,8,data/test/scenarios/overload_mild_seed08.csv,300,700,"Overload (mild): Current +10%, Acc1 +5%, Temp +1.0C, Flow -3%"
+overload,mild,9,data/test/scenarios/overload_mild_seed09.csv,300,700,"Overload (mild): Current +10%, Acc1 +5%, Temp +1.0C, Flow -3%"
+overload,mild,10,data/test/scenarios/overload_mild_seed10.csv,300,700,"Overload (mild): Current +10%, Acc1 +5%, Temp +1.0C, Flow -3%"
+overload,mild,11,data/test/scenarios/overload_mild_seed11.csv,300,700,"Overload (mild): Current +10%, Acc1 +5%, Temp +1.0C, Flow -3%"
+overload,mild,12,data/test/scenarios/overload_mild_seed12.csv,300,700,"Overload (mild): Current +10%, Acc1 +5%, Temp +1.0C, Flow -3%"
+overload,mild,13,data/test/scenarios/overload_mild_seed13.csv,300,700,"Overload (mild): Current +10%, Acc1 +5%, Temp +1.0C, Flow -3%"
+overload,mild,14,data/test/scenarios/overload_mild_seed14.csv,300,700,"Overload (mild): Current +10%, Acc1 +5%, Temp +1.0C, Flow -3%"
+overload,mild,15,data/test/scenarios/overload_mild_seed15.csv,300,700,"Overload (mild): Current +10%, Acc1 +5%, Temp +1.0C, Flow -3%"
+overload,mild,16,data/test/scenarios/overload_mild_seed16.csv,300,700,"Overload (mild): Current +10%, Acc1 +5%, Temp +1.0C, Flow -3%"
+overload,mild,17,data/test/scenarios/overload_mild_seed17.csv,300,700,"Overload (mild): Current +10%, Acc1 +5%, Temp +1.0C, Flow -3%"
+overload,mild,18,data/test/scenarios/overload_mild_seed18.csv,300,700,"Overload (mild): Current +10%, Acc1 +5%, Temp +1.0C, Flow -3%"
+overload,mild,19,data/test/scenarios/overload_mild_seed19.csv,300,700,"Overload (mild): Current +10%, Acc1 +5%, Temp +1.0C, Flow -3%"
+overload,moderate,0,data/test/scenarios/overload_moderate_seed00.csv,300,700,"Overload (moderate): Current +20%, Acc1 +10%, Temp +2.0C, Flow -6%"
+overload,moderate,1,data/test/scenarios/overload_moderate_seed01.csv,300,700,"Overload (moderate): Current +20%, Acc1 +10%, Temp +2.0C, Flow -6%"
+overload,moderate,2,data/test/scenarios/overload_moderate_seed02.csv,300,700,"Overload (moderate): Current +20%, Acc1 +10%, Temp +2.0C, Flow -6%"
+overload,moderate,3,data/test/scenarios/overload_moderate_seed03.csv,300,700,"Overload (moderate): Current +20%, Acc1 +10%, Temp +2.0C, Flow -6%"
+overload,moderate,4,data/test/scenarios/overload_moderate_seed04.csv,300,700,"Overload (moderate): Current +20%, Acc1 +10%, Temp +2.0C, Flow -6%"
+overload,moderate,5,data/test/scenarios/overload_moderate_seed05.csv,300,700,"Overload (moderate): Current +20%, Acc1 +10%, Temp +2.0C, Flow -6%"
+overload,moderate,6,data/test/scenarios/overload_moderate_seed06.csv,300,700,"Overload (moderate): Current +20%, Acc1 +10%, Temp +2.0C, Flow -6%"
+overload,moderate,7,data/test/scenarios/overload_moderate_seed07.csv,300,700,"Overload (moderate): Current +20%, Acc1 +10%, Temp +2.0C, Flow -6%"
+overload,moderate,8,data/test/scenarios/overload_moderate_seed08.csv,300,700,"Overload (moderate): Current +20%, Acc1 +10%, Temp +2.0C, Flow -6%"
+overload,moderate,9,data/test/scenarios/overload_moderate_seed09.csv,300,700,"Overload (moderate): Current +20%, Acc1 +10%, Temp +2.0C, Flow -6%"
+overload,moderate,10,data/test/scenarios/overload_moderate_seed10.csv,300,700,"Overload (moderate): Current +20%, Acc1 +10%, Temp +2.0C, Flow -6%"
+overload,moderate,11,data/test/scenarios/overload_moderate_seed11.csv,300,700,"Overload (moderate): Current +20%, Acc1 +10%, Temp +2.0C, Flow -6%"
+overload,moderate,12,data/test/scenarios/overload_moderate_seed12.csv,300,700,"Overload (moderate): Current +20%, Acc1 +10%, Temp +2.0C, Flow -6%"
+overload,moderate,13,data/test/scenarios/overload_moderate_seed13.csv,300,700,"Overload (moderate): Current +20%, Acc1 +10%, Temp +2.0C, Flow -6%"
+overload,moderate,14,data/test/scenarios/overload_moderate_seed14.csv,300,700,"Overload (moderate): Current +20%, Acc1 +10%, Temp +2.0C, Flow -6%"
+overload,moderate,15,data/test/scenarios/overload_moderate_seed15.csv,300,700,"Overload (moderate): Current +20%, Acc1 +10%, Temp +2.0C, Flow -6%"
+overload,moderate,16,data/test/scenarios/overload_moderate_seed16.csv,300,700,"Overload (moderate): Current +20%, Acc1 +10%, Temp +2.0C, Flow -6%"
+overload,moderate,17,data/test/scenarios/overload_moderate_seed17.csv,300,700,"Overload (moderate): Current +20%, Acc1 +10%, Temp +2.0C, Flow -6%"
+overload,moderate,18,data/test/scenarios/overload_moderate_seed18.csv,300,700,"Overload (moderate): Current +20%, Acc1 +10%, Temp +2.0C, Flow -6%"
+overload,moderate,19,data/test/scenarios/overload_moderate_seed19.csv,300,700,"Overload (moderate): Current +20%, Acc1 +10%, Temp +2.0C, Flow -6%"
+overload,severe,0,data/test/scenarios/overload_severe_seed00.csv,300,700,"Overload (severe): Current +35%, Acc1 +20%, Temp +4.0C, Flow -10%"
+overload,severe,1,data/test/scenarios/overload_severe_seed01.csv,300,700,"Overload (severe): Current +35%, Acc1 +20%, Temp +4.0C, Flow -10%"
+overload,severe,2,data/test/scenarios/overload_severe_seed02.csv,300,700,"Overload (severe): Current +35%, Acc1 +20%, Temp +4.0C, Flow -10%"
+overload,severe,3,data/test/scenarios/overload_severe_seed03.csv,300,700,"Overload (severe): Current +35%, Acc1 +20%, Temp +4.0C, Flow -10%"
+overload,severe,4,data/test/scenarios/overload_severe_seed04.csv,300,700,"Overload (severe): Current +35%, Acc1 +20%, Temp +4.0C, Flow -10%"
+overload,severe,5,data/test/scenarios/overload_severe_seed05.csv,300,700,"Overload (severe): Current +35%, Acc1 +20%, Temp +4.0C, Flow -10%"
+overload,severe,6,data/test/scenarios/overload_severe_seed06.csv,300,700,"Overload (severe): Current +35%, Acc1 +20%, Temp +4.0C, Flow -10%"
+overload,severe,7,data/test/scenarios/overload_severe_seed07.csv,300,700,"Overload (severe): Current +35%, Acc1 +20%, Temp +4.0C, Flow -10%"
+overload,severe,8,data/test/scenarios/overload_severe_seed08.csv,300,700,"Overload (severe): Current +35%, Acc1 +20%, Temp +4.0C, Flow -10%"
+overload,severe,9,data/test/scenarios/overload_severe_seed09.csv,300,700,"Overload (severe): Current +35%, Acc1 +20%, Temp +4.0C, Flow -10%"
+overload,severe,10,data/test/scenarios/overload_severe_seed10.csv,300,700,"Overload (severe): Current +35%, Acc1 +20%, Temp +4.0C, Flow -10%"
+overload,severe,11,data/test/scenarios/overload_severe_seed11.csv,300,700,"Overload (severe): Current +35%, Acc1 +20%, Temp +4.0C, Flow -10%"
+overload,severe,12,data/test/scenarios/overload_severe_seed12.csv,300,700,"Overload (severe): Current +35%, Acc1 +20%, Temp +4.0C, Flow -10%"
+overload,severe,13,data/test/scenarios/overload_severe_seed13.csv,300,700,"Overload (severe): Current +35%, Acc1 +20%, Temp +4.0C, Flow -10%"
+overload,severe,14,data/test/scenarios/overload_severe_seed14.csv,300,700,"Overload (severe): Current +35%, Acc1 +20%, Temp +4.0C, Flow -10%"
+overload,severe,15,data/test/scenarios/overload_severe_seed15.csv,300,700,"Overload (severe): Current +35%, Acc1 +20%, Temp +4.0C, Flow -10%"
+overload,severe,16,data/test/scenarios/overload_severe_seed16.csv,300,700,"Overload (severe): Current +35%, Acc1 +20%, Temp +4.0C, Flow -10%"
+overload,severe,17,data/test/scenarios/overload_severe_seed17.csv,300,700,"Overload (severe): Current +35%, Acc1 +20%, Temp +4.0C, Flow -10%"
+overload,severe,18,data/test/scenarios/overload_severe_seed18.csv,300,700,"Overload (severe): Current +35%, Acc1 +20%, Temp +4.0C, Flow -10%"
+overload,severe,19,data/test/scenarios/overload_severe_seed19.csv,300,700,"Overload (severe): Current +35%, Acc1 +20%, Temp +4.0C, Flow -10%"
+dry_run,mild,0,data/test/scenarios/dry_run_mild_seed00.csv,300,700,"Dry run (mild): Current -10%, Acc1 +10%, Temp +2.0C, Flow -20%"
+dry_run,mild,1,data/test/scenarios/dry_run_mild_seed01.csv,300,700,"Dry run (mild): Current -10%, Acc1 +10%, Temp +2.0C, Flow -20%"
+dry_run,mild,2,data/test/scenarios/dry_run_mild_seed02.csv,300,700,"Dry run (mild): Current -10%, Acc1 +10%, Temp +2.0C, Flow -20%"
+dry_run,mild,3,data/test/scenarios/dry_run_mild_seed03.csv,300,700,"Dry run (mild): Current -10%, Acc1 +10%, Temp +2.0C, Flow -20%"
+dry_run,mild,4,data/test/scenarios/dry_run_mild_seed04.csv,300,700,"Dry run (mild): Current -10%, Acc1 +10%, Temp +2.0C, Flow -20%"
+dry_run,mild,5,data/test/scenarios/dry_run_mild_seed05.csv,300,700,"Dry run (mild): Current -10%, Acc1 +10%, Temp +2.0C, Flow -20%"
+dry_run,mild,6,data/test/scenarios/dry_run_mild_seed06.csv,300,700,"Dry run (mild): Current -10%, Acc1 +10%, Temp +2.0C, Flow -20%"
+dry_run,mild,7,data/test/scenarios/dry_run_mild_seed07.csv,300,700,"Dry run (mild): Current -10%, Acc1 +10%, Temp +2.0C, Flow -20%"
+dry_run,mild,8,data/test/scenarios/dry_run_mild_seed08.csv,300,700,"Dry run (mild): Current -10%, Acc1 +10%, Temp +2.0C, Flow -20%"
+dry_run,mild,9,data/test/scenarios/dry_run_mild_seed09.csv,300,700,"Dry run (mild): Current -10%, Acc1 +10%, Temp +2.0C, Flow -20%"
+dry_run,mild,10,data/test/scenarios/dry_run_mild_seed10.csv,300,700,"Dry run (mild): Current -10%, Acc1 +10%, Temp +2.0C, Flow -20%"
+dry_run,mild,11,data/test/scenarios/dry_run_mild_seed11.csv,300,700,"Dry run (mild): Current -10%, Acc1 +10%, Temp +2.0C, Flow -20%"
+dry_run,mild,12,data/test/scenarios/dry_run_mild_seed12.csv,300,700,"Dry run (mild): Current -10%, Acc1 +10%, Temp +2.0C, Flow -20%"
+dry_run,mild,13,data/test/scenarios/dry_run_mild_seed13.csv,300,700,"Dry run (mild): Current -10%, Acc1 +10%, Temp +2.0C, Flow -20%"
+dry_run,mild,14,data/test/scenarios/dry_run_mild_seed14.csv,300,700,"Dry run (mild): Current -10%, Acc1 +10%, Temp +2.0C, Flow -20%"
+dry_run,mild,15,data/test/scenarios/dry_run_mild_seed15.csv,300,700,"Dry run (mild): Current -10%, Acc1 +10%, Temp +2.0C, Flow -20%"
+dry_run,mild,16,data/test/scenarios/dry_run_mild_seed16.csv,300,700,"Dry run (mild): Current -10%, Acc1 +10%, Temp +2.0C, Flow -20%"
+dry_run,mild,17,data/test/scenarios/dry_run_mild_seed17.csv,300,700,"Dry run (mild): Current -10%, Acc1 +10%, Temp +2.0C, Flow -20%"
+dry_run,mild,18,data/test/scenarios/dry_run_mild_seed18.csv,300,700,"Dry run (mild): Current -10%, Acc1 +10%, Temp +2.0C, Flow -20%"
+dry_run,mild,19,data/test/scenarios/dry_run_mild_seed19.csv,300,700,"Dry run (mild): Current -10%, Acc1 +10%, Temp +2.0C, Flow -20%"
+dry_run,moderate,0,data/test/scenarios/dry_run_moderate_seed00.csv,300,700,"Dry run (moderate): Current -20%, Acc1 +25%, Temp +5.0C, Flow -40%"
+dry_run,moderate,1,data/test/scenarios/dry_run_moderate_seed01.csv,300,700,"Dry run (moderate): Current -20%, Acc1 +25%, Temp +5.0C, Flow -40%"
+dry_run,moderate,2,data/test/scenarios/dry_run_moderate_seed02.csv,300,700,"Dry run (moderate): Current -20%, Acc1 +25%, Temp +5.0C, Flow -40%"
+dry_run,moderate,3,data/test/scenarios/dry_run_moderate_seed03.csv,300,700,"Dry run (moderate): Current -20%, Acc1 +25%, Temp +5.0C, Flow -40%"
+dry_run,moderate,4,data/test/scenarios/dry_run_moderate_seed04.csv,300,700,"Dry run (moderate): Current -20%, Acc1 +25%, Temp +5.0C, Flow -40%"
+dry_run,moderate,5,data/test/scenarios/dry_run_moderate_seed05.csv,300,700,"Dry run (moderate): Current -20%, Acc1 +25%, Temp +5.0C, Flow -40%"
+dry_run,moderate,6,data/test/scenarios/dry_run_moderate_seed06.csv,300,700,"Dry run (moderate): Current -20%, Acc1 +25%, Temp +5.0C, Flow -40%"
+dry_run,moderate,7,data/test/scenarios/dry_run_moderate_seed07.csv,300,700,"Dry run (moderate): Current -20%, Acc1 +25%, Temp +5.0C, Flow -40%"
+dry_run,moderate,8,data/test/scenarios/dry_run_moderate_seed08.csv,300,700,"Dry run (moderate): Current -20%, Acc1 +25%, Temp +5.0C, Flow -40%"
+dry_run,moderate,9,data/test/scenarios/dry_run_moderate_seed09.csv,300,700,"Dry run (moderate): Current -20%, Acc1 +25%, Temp +5.0C, Flow -40%"
+dry_run,moderate,10,data/test/scenarios/dry_run_moderate_seed10.csv,300,700,"Dry run (moderate): Current -20%, Acc1 +25%, Temp +5.0C, Flow -40%"
+dry_run,moderate,11,data/test/scenarios/dry_run_moderate_seed11.csv,300,700,"Dry run (moderate): Current -20%, Acc1 +25%, Temp +5.0C, Flow -40%"
+dry_run,moderate,12,data/test/scenarios/dry_run_moderate_seed12.csv,300,700,"Dry run (moderate): Current -20%, Acc1 +25%, Temp +5.0C, Flow -40%"
+dry_run,moderate,13,data/test/scenarios/dry_run_moderate_seed13.csv,300,700,"Dry run (moderate): Current -20%, Acc1 +25%, Temp +5.0C, Flow -40%"
+dry_run,moderate,14,data/test/scenarios/dry_run_moderate_seed14.csv,300,700,"Dry run (moderate): Current -20%, Acc1 +25%, Temp +5.0C, Flow -40%"
+dry_run,moderate,15,data/test/scenarios/dry_run_moderate_seed15.csv,300,700,"Dry run (moderate): Current -20%, Acc1 +25%, Temp +5.0C, Flow -40%"
+dry_run,moderate,16,data/test/scenarios/dry_run_moderate_seed16.csv,300,700,"Dry run (moderate): Current -20%, Acc1 +25%, Temp +5.0C, Flow -40%"
+dry_run,moderate,17,data/test/scenarios/dry_run_moderate_seed17.csv,300,700,"Dry run (moderate): Current -20%, Acc1 +25%, Temp +5.0C, Flow -40%"
+dry_run,moderate,18,data/test/scenarios/dry_run_moderate_seed18.csv,300,700,"Dry run (moderate): Current -20%, Acc1 +25%, Temp +5.0C, Flow -40%"
+dry_run,moderate,19,data/test/scenarios/dry_run_moderate_seed19.csv,300,700,"Dry run (moderate): Current -20%, Acc1 +25%, Temp +5.0C, Flow -40%"
+dry_run,severe,0,data/test/scenarios/dry_run_severe_seed00.csv,300,700,"Dry run (severe): Current -30%, Acc1 +50%, Temp +8.0C, Flow -60%"
+dry_run,severe,1,data/test/scenarios/dry_run_severe_seed01.csv,300,700,"Dry run (severe): Current -30%, Acc1 +50%, Temp +8.0C, Flow -60%"
+dry_run,severe,2,data/test/scenarios/dry_run_severe_seed02.csv,300,700,"Dry run (severe): Current -30%, Acc1 +50%, Temp +8.0C, Flow -60%"
+dry_run,severe,3,data/test/scenarios/dry_run_severe_seed03.csv,300,700,"Dry run (severe): Current -30%, Acc1 +50%, Temp +8.0C, Flow -60%"
+dry_run,severe,4,data/test/scenarios/dry_run_severe_seed04.csv,300,700,"Dry run (severe): Current -30%, Acc1 +50%, Temp +8.0C, Flow -60%"
+dry_run,severe,5,data/test/scenarios/dry_run_severe_seed05.csv,300,700,"Dry run (severe): Current -30%, Acc1 +50%, Temp +8.0C, Flow -60%"
+dry_run,severe,6,data/test/scenarios/dry_run_severe_seed06.csv,300,700,"Dry run (severe): Current -30%, Acc1 +50%, Temp +8.0C, Flow -60%"
+dry_run,severe,7,data/test/scenarios/dry_run_severe_seed07.csv,300,700,"Dry run (severe): Current -30%, Acc1 +50%, Temp +8.0C, Flow -60%"
+dry_run,severe,8,data/test/scenarios/dry_run_severe_seed08.csv,300,700,"Dry run (severe): Current -30%, Acc1 +50%, Temp +8.0C, Flow -60%"
+dry_run,severe,9,data/test/scenarios/dry_run_severe_seed09.csv,300,700,"Dry run (severe): Current -30%, Acc1 +50%, Temp +8.0C, Flow -60%"
+dry_run,severe,10,data/test/scenarios/dry_run_severe_seed10.csv,300,700,"Dry run (severe): Current -30%, Acc1 +50%, Temp +8.0C, Flow -60%"
+dry_run,severe,11,data/test/scenarios/dry_run_severe_seed11.csv,300,700,"Dry run (severe): Current -30%, Acc1 +50%, Temp +8.0C, Flow -60%"
+dry_run,severe,12,data/test/scenarios/dry_run_severe_seed12.csv,300,700,"Dry run (severe): Current -30%, Acc1 +50%, Temp +8.0C, Flow -60%"
+dry_run,severe,13,data/test/scenarios/dry_run_severe_seed13.csv,300,700,"Dry run (severe): Current -30%, Acc1 +50%, Temp +8.0C, Flow -60%"
+dry_run,severe,14,data/test/scenarios/dry_run_severe_seed14.csv,300,700,"Dry run (severe): Current -30%, Acc1 +50%, Temp +8.0C, Flow -60%"
+dry_run,severe,15,data/test/scenarios/dry_run_severe_seed15.csv,300,700,"Dry run (severe): Current -30%, Acc1 +50%, Temp +8.0C, Flow -60%"
+dry_run,severe,16,data/test/scenarios/dry_run_severe_seed16.csv,300,700,"Dry run (severe): Current -30%, Acc1 +50%, Temp +8.0C, Flow -60%"
+dry_run,severe,17,data/test/scenarios/dry_run_severe_seed17.csv,300,700,"Dry run (severe): Current -30%, Acc1 +50%, Temp +8.0C, Flow -60%"
+dry_run,severe,18,data/test/scenarios/dry_run_severe_seed18.csv,300,700,"Dry run (severe): Current -30%, Acc1 +50%, Temp +8.0C, Flow -60%"
+dry_run,severe,19,data/test/scenarios/dry_run_severe_seed19.csv,300,700,"Dry run (severe): Current -30%, Acc1 +50%, Temp +8.0C, Flow -60%"
+overheating,mild,0,data/test/scenarios/overheating_mild_seed00.csv,300,700,"Overheating (mild): Temp +3.0C, Current +3%"
+overheating,mild,1,data/test/scenarios/overheating_mild_seed01.csv,300,700,"Overheating (mild): Temp +3.0C, Current +3%"
+overheating,mild,2,data/test/scenarios/overheating_mild_seed02.csv,300,700,"Overheating (mild): Temp +3.0C, Current +3%"
+overheating,mild,3,data/test/scenarios/overheating_mild_seed03.csv,300,700,"Overheating (mild): Temp +3.0C, Current +3%"
+overheating,mild,4,data/test/scenarios/overheating_mild_seed04.csv,300,700,"Overheating (mild): Temp +3.0C, Current +3%"
+overheating,mild,5,data/test/scenarios/overheating_mild_seed05.csv,300,700,"Overheating (mild): Temp +3.0C, Current +3%"
+overheating,mild,6,data/test/scenarios/overheating_mild_seed06.csv,300,700,"Overheating (mild): Temp +3.0C, Current +3%"
+overheating,mild,7,data/test/scenarios/overheating_mild_seed07.csv,300,700,"Overheating (mild): Temp +3.0C, Current +3%"
+overheating,mild,8,data/test/scenarios/overheating_mild_seed08.csv,300,700,"Overheating (mild): Temp +3.0C, Current +3%"
+overheating,mild,9,data/test/scenarios/overheating_mild_seed09.csv,300,700,"Overheating (mild): Temp +3.0C, Current +3%"
+overheating,mild,10,data/test/scenarios/overheating_mild_seed10.csv,300,700,"Overheating (mild): Temp +3.0C, Current +3%"
+overheating,mild,11,data/test/scenarios/overheating_mild_seed11.csv,300,700,"Overheating (mild): Temp +3.0C, Current +3%"
+overheating,mild,12,data/test/scenarios/overheating_mild_seed12.csv,300,700,"Overheating (mild): Temp +3.0C, Current +3%"
+overheating,mild,13,data/test/scenarios/overheating_mild_seed13.csv,300,700,"Overheating (mild): Temp +3.0C, Current +3%"
+overheating,mild,14,data/test/scenarios/overheating_mild_seed14.csv,300,700,"Overheating (mild): Temp +3.0C, Current +3%"
+overheating,mild,15,data/test/scenarios/overheating_mild_seed15.csv,300,700,"Overheating (mild): Temp +3.0C, Current +3%"
+overheating,mild,16,data/test/scenarios/overheating_mild_seed16.csv,300,700,"Overheating (mild): Temp +3.0C, Current +3%"
+overheating,mild,17,data/test/scenarios/overheating_mild_seed17.csv,300,700,"Overheating (mild): Temp +3.0C, Current +3%"
+overheating,mild,18,data/test/scenarios/overheating_mild_seed18.csv,300,700,"Overheating (mild): Temp +3.0C, Current +3%"
+overheating,mild,19,data/test/scenarios/overheating_mild_seed19.csv,300,700,"Overheating (mild): Temp +3.0C, Current +3%"
+overheating,moderate,0,data/test/scenarios/overheating_moderate_seed00.csv,300,700,"Overheating (moderate): Temp +7.0C, Current +6%"
+overheating,moderate,1,data/test/scenarios/overheating_moderate_seed01.csv,300,700,"Overheating (moderate): Temp +7.0C, Current +6%"
+overheating,moderate,2,data/test/scenarios/overheating_moderate_seed02.csv,300,700,"Overheating (moderate): Temp +7.0C, Current +6%"
+overheating,moderate,3,data/test/scenarios/overheating_moderate_seed03.csv,300,700,"Overheating (moderate): Temp +7.0C, Current +6%"
+overheating,moderate,4,data/test/scenarios/overheating_moderate_seed04.csv,300,700,"Overheating (moderate): Temp +7.0C, Current +6%"
+overheating,moderate,5,data/test/scenarios/overheating_moderate_seed05.csv,300,700,"Overheating (moderate): Temp +7.0C, Current +6%"
+overheating,moderate,6,data/test/scenarios/overheating_moderate_seed06.csv,300,700,"Overheating (moderate): Temp +7.0C, Current +6%"
+overheating,moderate,7,data/test/scenarios/overheating_moderate_seed07.csv,300,700,"Overheating (moderate): Temp +7.0C, Current +6%"
+overheating,moderate,8,data/test/scenarios/overheating_moderate_seed08.csv,300,700,"Overheating (moderate): Temp +7.0C, Current +6%"
+overheating,moderate,9,data/test/scenarios/overheating_moderate_seed09.csv,300,700,"Overheating (moderate): Temp +7.0C, Current +6%"
+overheating,moderate,10,data/test/scenarios/overheating_moderate_seed10.csv,300,700,"Overheating (moderate): Temp +7.0C, Current +6%"
+overheating,moderate,11,data/test/scenarios/overheating_moderate_seed11.csv,300,700,"Overheating (moderate): Temp +7.0C, Current +6%"
+overheating,moderate,12,data/test/scenarios/overheating_moderate_seed12.csv,300,700,"Overheating (moderate): Temp +7.0C, Current +6%"
+overheating,moderate,13,data/test/scenarios/overheating_moderate_seed13.csv,300,700,"Overheating (moderate): Temp +7.0C, Current +6%"
+overheating,moderate,14,data/test/scenarios/overheating_moderate_seed14.csv,300,700,"Overheating (moderate): Temp +7.0C, Current +6%"
+overheating,moderate,15,data/test/scenarios/overheating_moderate_seed15.csv,300,700,"Overheating (moderate): Temp +7.0C, Current +6%"
+overheating,moderate,16,data/test/scenarios/overheating_moderate_seed16.csv,300,700,"Overheating (moderate): Temp +7.0C, Current +6%"
+overheating,moderate,17,data/test/scenarios/overheating_moderate_seed17.csv,300,700,"Overheating (moderate): Temp +7.0C, Current +6%"
+overheating,moderate,18,data/test/scenarios/overheating_moderate_seed18.csv,300,700,"Overheating (moderate): Temp +7.0C, Current +6%"
+overheating,moderate,19,data/test/scenarios/overheating_moderate_seed19.csv,300,700,"Overheating (moderate): Temp +7.0C, Current +6%"
+overheating,severe,0,data/test/scenarios/overheating_severe_seed00.csv,300,700,"Overheating (severe): Temp +12.0C, Current +10%"
+overheating,severe,1,data/test/scenarios/overheating_severe_seed01.csv,300,700,"Overheating (severe): Temp +12.0C, Current +10%"
+overheating,severe,2,data/test/scenarios/overheating_severe_seed02.csv,300,700,"Overheating (severe): Temp +12.0C, Current +10%"
+overheating,severe,3,data/test/scenarios/overheating_severe_seed03.csv,300,700,"Overheating (severe): Temp +12.0C, Current +10%"
+overheating,severe,4,data/test/scenarios/overheating_severe_seed04.csv,300,700,"Overheating (severe): Temp +12.0C, Current +10%"
+overheating,severe,5,data/test/scenarios/overheating_severe_seed05.csv,300,700,"Overheating (severe): Temp +12.0C, Current +10%"
+overheating,severe,6,data/test/scenarios/overheating_severe_seed06.csv,300,700,"Overheating (severe): Temp +12.0C, Current +10%"
+overheating,severe,7,data/test/scenarios/overheating_severe_seed07.csv,300,700,"Overheating (severe): Temp +12.0C, Current +10%"
+overheating,severe,8,data/test/scenarios/overheating_severe_seed08.csv,300,700,"Overheating (severe): Temp +12.0C, Current +10%"
+overheating,severe,9,data/test/scenarios/overheating_severe_seed09.csv,300,700,"Overheating (severe): Temp +12.0C, Current +10%"
+overheating,severe,10,data/test/scenarios/overheating_severe_seed10.csv,300,700,"Overheating (severe): Temp +12.0C, Current +10%"
+overheating,severe,11,data/test/scenarios/overheating_severe_seed11.csv,300,700,"Overheating (severe): Temp +12.0C, Current +10%"
+overheating,severe,12,data/test/scenarios/overheating_severe_seed12.csv,300,700,"Overheating (severe): Temp +12.0C, Current +10%"
+overheating,severe,13,data/test/scenarios/overheating_severe_seed13.csv,300,700,"Overheating (severe): Temp +12.0C, Current +10%"
+overheating,severe,14,data/test/scenarios/overheating_severe_seed14.csv,300,700,"Overheating (severe): Temp +12.0C, Current +10%"
+overheating,severe,15,data/test/scenarios/overheating_severe_seed15.csv,300,700,"Overheating (severe): Temp +12.0C, Current +10%"
+overheating,severe,16,data/test/scenarios/overheating_severe_seed16.csv,300,700,"Overheating (severe): Temp +12.0C, Current +10%"
+overheating,severe,17,data/test/scenarios/overheating_severe_seed17.csv,300,700,"Overheating (severe): Temp +12.0C, Current +10%"
+overheating,severe,18,data/test/scenarios/overheating_severe_seed18.csv,300,700,"Overheating (severe): Temp +12.0C, Current +10%"
+overheating,severe,19,data/test/scenarios/overheating_severe_seed19.csv,300,700,"Overheating (severe): Temp +12.0C, Current +10%"
+excess_vibration,mild,0,data/test/scenarios/excess_vibration_mild_seed00.csv,300,700,Excess vibration (mild): Acc1 & Acc2 x1.3
+excess_vibration,mild,1,data/test/scenarios/excess_vibration_mild_seed01.csv,300,700,Excess vibration (mild): Acc1 & Acc2 x1.3
+excess_vibration,mild,2,data/test/scenarios/excess_vibration_mild_seed02.csv,300,700,Excess vibration (mild): Acc1 & Acc2 x1.3
+excess_vibration,mild,3,data/test/scenarios/excess_vibration_mild_seed03.csv,300,700,Excess vibration (mild): Acc1 & Acc2 x1.3
+excess_vibration,mild,4,data/test/scenarios/excess_vibration_mild_seed04.csv,300,700,Excess vibration (mild): Acc1 & Acc2 x1.3
+excess_vibration,mild,5,data/test/scenarios/excess_vibration_mild_seed05.csv,300,700,Excess vibration (mild): Acc1 & Acc2 x1.3
+excess_vibration,mild,6,data/test/scenarios/excess_vibration_mild_seed06.csv,300,700,Excess vibration (mild): Acc1 & Acc2 x1.3
+excess_vibration,mild,7,data/test/scenarios/excess_vibration_mild_seed07.csv,300,700,Excess vibration (mild): Acc1 & Acc2 x1.3
+excess_vibration,mild,8,data/test/scenarios/excess_vibration_mild_seed08.csv,300,700,Excess vibration (mild): Acc1 & Acc2 x1.3
+excess_vibration,mild,9,data/test/scenarios/excess_vibration_mild_seed09.csv,300,700,Excess vibration (mild): Acc1 & Acc2 x1.3
+excess_vibration,mild,10,data/test/scenarios/excess_vibration_mild_seed10.csv,300,700,Excess vibration (mild): Acc1 & Acc2 x1.3
+excess_vibration,mild,11,data/test/scenarios/excess_vibration_mild_seed11.csv,300,700,Excess vibration (mild): Acc1 & Acc2 x1.3
+excess_vibration,mild,12,data/test/scenarios/excess_vibration_mild_seed12.csv,300,700,Excess vibration (mild): Acc1 & Acc2 x1.3
+excess_vibration,mild,13,data/test/scenarios/excess_vibration_mild_seed13.csv,300,700,Excess vibration (mild): Acc1 & Acc2 x1.3
+excess_vibration,mild,14,data/test/scenarios/excess_vibration_mild_seed14.csv,300,700,Excess vibration (mild): Acc1 & Acc2 x1.3
+excess_vibration,mild,15,data/test/scenarios/excess_vibration_mild_seed15.csv,300,700,Excess vibration (mild): Acc1 & Acc2 x1.3
+excess_vibration,mild,16,data/test/scenarios/excess_vibration_mild_seed16.csv,300,700,Excess vibration (mild): Acc1 & Acc2 x1.3
+excess_vibration,mild,17,data/test/scenarios/excess_vibration_mild_seed17.csv,300,700,Excess vibration (mild): Acc1 & Acc2 x1.3
+excess_vibration,mild,18,data/test/scenarios/excess_vibration_mild_seed18.csv,300,700,Excess vibration (mild): Acc1 & Acc2 x1.3
+excess_vibration,mild,19,data/test/scenarios/excess_vibration_mild_seed19.csv,300,700,Excess vibration (mild): Acc1 & Acc2 x1.3
+excess_vibration,moderate,0,data/test/scenarios/excess_vibration_moderate_seed00.csv,300,700,Excess vibration (moderate): Acc1 & Acc2 x1.8
+excess_vibration,moderate,1,data/test/scenarios/excess_vibration_moderate_seed01.csv,300,700,Excess vibration (moderate): Acc1 & Acc2 x1.8
+excess_vibration,moderate,2,data/test/scenarios/excess_vibration_moderate_seed02.csv,300,700,Excess vibration (moderate): Acc1 & Acc2 x1.8
+excess_vibration,moderate,3,data/test/scenarios/excess_vibration_moderate_seed03.csv,300,700,Excess vibration (moderate): Acc1 & Acc2 x1.8
+excess_vibration,moderate,4,data/test/scenarios/excess_vibration_moderate_seed04.csv,300,700,Excess vibration (moderate): Acc1 & Acc2 x1.8
+excess_vibration,moderate,5,data/test/scenarios/excess_vibration_moderate_seed05.csv,300,700,Excess vibration (moderate): Acc1 & Acc2 x1.8
+excess_vibration,moderate,6,data/test/scenarios/excess_vibration_moderate_seed06.csv,300,700,Excess vibration (moderate): Acc1 & Acc2 x1.8
+excess_vibration,moderate,7,data/test/scenarios/excess_vibration_moderate_seed07.csv,300,700,Excess vibration (moderate): Acc1 & Acc2 x1.8
+excess_vibration,moderate,8,data/test/scenarios/excess_vibration_moderate_seed08.csv,300,700,Excess vibration (moderate): Acc1 & Acc2 x1.8
+excess_vibration,moderate,9,data/test/scenarios/excess_vibration_moderate_seed09.csv,300,700,Excess vibration (moderate): Acc1 & Acc2 x1.8
+excess_vibration,moderate,10,data/test/scenarios/excess_vibration_moderate_seed10.csv,300,700,Excess vibration (moderate): Acc1 & Acc2 x1.8
+excess_vibration,moderate,11,data/test/scenarios/excess_vibration_moderate_seed11.csv,300,700,Excess vibration (moderate): Acc1 & Acc2 x1.8
+excess_vibration,moderate,12,data/test/scenarios/excess_vibration_moderate_seed12.csv,300,700,Excess vibration (moderate): Acc1 & Acc2 x1.8
+excess_vibration,moderate,13,data/test/scenarios/excess_vibration_moderate_seed13.csv,300,700,Excess vibration (moderate): Acc1 & Acc2 x1.8
+excess_vibration,moderate,14,data/test/scenarios/excess_vibration_moderate_seed14.csv,300,700,Excess vibration (moderate): Acc1 & Acc2 x1.8
+excess_vibration,moderate,15,data/test/scenarios/excess_vibration_moderate_seed15.csv,300,700,Excess vibration (moderate): Acc1 & Acc2 x1.8
+excess_vibration,moderate,16,data/test/scenarios/excess_vibration_moderate_seed16.csv,300,700,Excess vibration (moderate): Acc1 & Acc2 x1.8
+excess_vibration,moderate,17,data/test/scenarios/excess_vibration_moderate_seed17.csv,300,700,Excess vibration (moderate): Acc1 & Acc2 x1.8
+excess_vibration,moderate,18,data/test/scenarios/excess_vibration_moderate_seed18.csv,300,700,Excess vibration (moderate): Acc1 & Acc2 x1.8
+excess_vibration,moderate,19,data/test/scenarios/excess_vibration_moderate_seed19.csv,300,700,Excess vibration (moderate): Acc1 & Acc2 x1.8
+excess_vibration,severe,0,data/test/scenarios/excess_vibration_severe_seed00.csv,300,700,Excess vibration (severe): Acc1 & Acc2 x2.5
+excess_vibration,severe,1,data/test/scenarios/excess_vibration_severe_seed01.csv,300,700,Excess vibration (severe): Acc1 & Acc2 x2.5
+excess_vibration,severe,2,data/test/scenarios/excess_vibration_severe_seed02.csv,300,700,Excess vibration (severe): Acc1 & Acc2 x2.5
+excess_vibration,severe,3,data/test/scenarios/excess_vibration_severe_seed03.csv,300,700,Excess vibration (severe): Acc1 & Acc2 x2.5
+excess_vibration,severe,4,data/test/scenarios/excess_vibration_severe_seed04.csv,300,700,Excess vibration (severe): Acc1 & Acc2 x2.5
+excess_vibration,severe,5,data/test/scenarios/excess_vibration_severe_seed05.csv,300,700,Excess vibration (severe): Acc1 & Acc2 x2.5
+excess_vibration,severe,6,data/test/scenarios/excess_vibration_severe_seed06.csv,300,700,Excess vibration (severe): Acc1 & Acc2 x2.5
+excess_vibration,severe,7,data/test/scenarios/excess_vibration_severe_seed07.csv,300,700,Excess vibration (severe): Acc1 & Acc2 x2.5
+excess_vibration,severe,8,data/test/scenarios/excess_vibration_severe_seed08.csv,300,700,Excess vibration (severe): Acc1 & Acc2 x2.5
+excess_vibration,severe,9,data/test/scenarios/excess_vibration_severe_seed09.csv,300,700,Excess vibration (severe): Acc1 & Acc2 x2.5
+excess_vibration,severe,10,data/test/scenarios/excess_vibration_severe_seed10.csv,300,700,Excess vibration (severe): Acc1 & Acc2 x2.5
+excess_vibration,severe,11,data/test/scenarios/excess_vibration_severe_seed11.csv,300,700,Excess vibration (severe): Acc1 & Acc2 x2.5
+excess_vibration,severe,12,data/test/scenarios/excess_vibration_severe_seed12.csv,300,700,Excess vibration (severe): Acc1 & Acc2 x2.5
+excess_vibration,severe,13,data/test/scenarios/excess_vibration_severe_seed13.csv,300,700,Excess vibration (severe): Acc1 & Acc2 x2.5
+excess_vibration,severe,14,data/test/scenarios/excess_vibration_severe_seed14.csv,300,700,Excess vibration (severe): Acc1 & Acc2 x2.5
+excess_vibration,severe,15,data/test/scenarios/excess_vibration_severe_seed15.csv,300,700,Excess vibration (severe): Acc1 & Acc2 x2.5
+excess_vibration,severe,16,data/test/scenarios/excess_vibration_severe_seed16.csv,300,700,Excess vibration (severe): Acc1 & Acc2 x2.5
+excess_vibration,severe,17,data/test/scenarios/excess_vibration_severe_seed17.csv,300,700,Excess vibration (severe): Acc1 & Acc2 x2.5
+excess_vibration,severe,18,data/test/scenarios/excess_vibration_severe_seed18.csv,300,700,Excess vibration (severe): Acc1 & Acc2 x2.5
+excess_vibration,severe,19,data/test/scenarios/excess_vibration_severe_seed19.csv,300,700,Excess vibration (severe): Acc1 & Acc2 x2.5
+sensor_glitch,control,0,data/test/scenarios/sensor_glitch_control_seed00.csv,-1,-1,Control: 5 isolated single-reading x3 glitches (label=0)
+sensor_glitch,control,1,data/test/scenarios/sensor_glitch_control_seed01.csv,-1,-1,Control: 5 isolated single-reading x3 glitches (label=0)
+sensor_glitch,control,2,data/test/scenarios/sensor_glitch_control_seed02.csv,-1,-1,Control: 5 isolated single-reading x3 glitches (label=0)
+sensor_glitch,control,3,data/test/scenarios/sensor_glitch_control_seed03.csv,-1,-1,Control: 5 isolated single-reading x3 glitches (label=0)
+sensor_glitch,control,4,data/test/scenarios/sensor_glitch_control_seed04.csv,-1,-1,Control: 5 isolated single-reading x3 glitches (label=0)
+sensor_glitch,control,5,data/test/scenarios/sensor_glitch_control_seed05.csv,-1,-1,Control: 5 isolated single-reading x3 glitches (label=0)
+sensor_glitch,control,6,data/test/scenarios/sensor_glitch_control_seed06.csv,-1,-1,Control: 5 isolated single-reading x3 glitches (label=0)
+sensor_glitch,control,7,data/test/scenarios/sensor_glitch_control_seed07.csv,-1,-1,Control: 5 isolated single-reading x3 glitches (label=0)
+sensor_glitch,control,8,data/test/scenarios/sensor_glitch_control_seed08.csv,-1,-1,Control: 5 isolated single-reading x3 glitches (label=0)
+sensor_glitch,control,9,data/test/scenarios/sensor_glitch_control_seed09.csv,-1,-1,Control: 5 isolated single-reading x3 glitches (label=0)
+sensor_glitch,control,10,data/test/scenarios/sensor_glitch_control_seed10.csv,-1,-1,Control: 5 isolated single-reading x3 glitches (label=0)
+sensor_glitch,control,11,data/test/scenarios/sensor_glitch_control_seed11.csv,-1,-1,Control: 5 isolated single-reading x3 glitches (label=0)
+sensor_glitch,control,12,data/test/scenarios/sensor_glitch_control_seed12.csv,-1,-1,Control: 5 isolated single-reading x3 glitches (label=0)
+sensor_glitch,control,13,data/test/scenarios/sensor_glitch_control_seed13.csv,-1,-1,Control: 5 isolated single-reading x3 glitches (label=0)
+sensor_glitch,control,14,data/test/scenarios/sensor_glitch_control_seed14.csv,-1,-1,Control: 5 isolated single-reading x3 glitches (label=0)
+sensor_glitch,control,15,data/test/scenarios/sensor_glitch_control_seed15.csv,-1,-1,Control: 5 isolated single-reading x3 glitches (label=0)
+sensor_glitch,control,16,data/test/scenarios/sensor_glitch_control_seed16.csv,-1,-1,Control: 5 isolated single-reading x3 glitches (label=0)
+sensor_glitch,control,17,data/test/scenarios/sensor_glitch_control_seed17.csv,-1,-1,Control: 5 isolated single-reading x3 glitches (label=0)
+sensor_glitch,control,18,data/test/scenarios/sensor_glitch_control_seed18.csv,-1,-1,Control: 5 isolated single-reading x3 glitches (label=0)
+sensor_glitch,control,19,data/test/scenarios/sensor_glitch_control_seed19.csv,-1,-1,Control: 5 isolated single-reading x3 glitches (label=0)
+slow_drift,control,0,data/test/scenarios/slow_drift_control_seed00.csv,-1,-1,Control: linear Temperature drift +0 -> +6.0C over 900s (label=0)
+slow_drift,control,1,data/test/scenarios/slow_drift_control_seed01.csv,-1,-1,Control: linear Temperature drift +0 -> +6.0C over 900s (label=0)
+slow_drift,control,2,data/test/scenarios/slow_drift_control_seed02.csv,-1,-1,Control: linear Temperature drift +0 -> +6.0C over 900s (label=0)
+slow_drift,control,3,data/test/scenarios/slow_drift_control_seed03.csv,-1,-1,Control: linear Temperature drift +0 -> +6.0C over 900s (label=0)
+slow_drift,control,4,data/test/scenarios/slow_drift_control_seed04.csv,-1,-1,Control: linear Temperature drift +0 -> +6.0C over 900s (label=0)
+slow_drift,control,5,data/test/scenarios/slow_drift_control_seed05.csv,-1,-1,Control: linear Temperature drift +0 -> +6.0C over 900s (label=0)
+slow_drift,control,6,data/test/scenarios/slow_drift_control_seed06.csv,-1,-1,Control: linear Temperature drift +0 -> +6.0C over 900s (label=0)
+slow_drift,control,7,data/test/scenarios/slow_drift_control_seed07.csv,-1,-1,Control: linear Temperature drift +0 -> +6.0C over 900s (label=0)
+slow_drift,control,8,data/test/scenarios/slow_drift_control_seed08.csv,-1,-1,Control: linear Temperature drift +0 -> +6.0C over 900s (label=0)
+slow_drift,control,9,data/test/scenarios/slow_drift_control_seed09.csv,-1,-1,Control: linear Temperature drift +0 -> +6.0C over 900s (label=0)
+slow_drift,control,10,data/test/scenarios/slow_drift_control_seed10.csv,-1,-1,Control: linear Temperature drift +0 -> +6.0C over 900s (label=0)
+slow_drift,control,11,data/test/scenarios/slow_drift_control_seed11.csv,-1,-1,Control: linear Temperature drift +0 -> +6.0C over 900s (label=0)
+slow_drift,control,12,data/test/scenarios/slow_drift_control_seed12.csv,-1,-1,Control: linear Temperature drift +0 -> +6.0C over 900s (label=0)
+slow_drift,control,13,data/test/scenarios/slow_drift_control_seed13.csv,-1,-1,Control: linear Temperature drift +0 -> +6.0C over 900s (label=0)
+slow_drift,control,14,data/test/scenarios/slow_drift_control_seed14.csv,-1,-1,Control: linear Temperature drift +0 -> +6.0C over 900s (label=0)
+slow_drift,control,15,data/test/scenarios/slow_drift_control_seed15.csv,-1,-1,Control: linear Temperature drift +0 -> +6.0C over 900s (label=0)
+slow_drift,control,16,data/test/scenarios/slow_drift_control_seed16.csv,-1,-1,Control: linear Temperature drift +0 -> +6.0C over 900s (label=0)
+slow_drift,control,17,data/test/scenarios/slow_drift_control_seed17.csv,-1,-1,Control: linear Temperature drift +0 -> +6.0C over 900s (label=0)
+slow_drift,control,18,data/test/scenarios/slow_drift_control_seed18.csv,-1,-1,Control: linear Temperature drift +0 -> +6.0C over 900s (label=0)
+slow_drift,control,19,data/test/scenarios/slow_drift_control_seed19.csv,-1,-1,Control: linear Temperature drift +0 -> +6.0C over 900s (label=0)
+normal_baseline,control,0,data/test/scenarios/normal_baseline_control_seed00.csv,-1,-1,Control: untouched real normal window from holdout test files (label=0)
+normal_baseline,control,1,data/test/scenarios/normal_baseline_control_seed01.csv,-1,-1,Control: untouched real normal window from holdout test files (label=0)
+normal_baseline,control,2,data/test/scenarios/normal_baseline_control_seed02.csv,-1,-1,Control: untouched real normal window from holdout test files (label=0)
+normal_baseline,control,3,data/test/scenarios/normal_baseline_control_seed03.csv,-1,-1,Control: untouched real normal window from holdout test files (label=0)
+normal_baseline,control,4,data/test/scenarios/normal_baseline_control_seed04.csv,-1,-1,Control: untouched real normal window from holdout test files (label=0)
+normal_baseline,control,5,data/test/scenarios/normal_baseline_control_seed05.csv,-1,-1,Control: untouched real normal window from holdout test files (label=0)
+normal_baseline,control,6,data/test/scenarios/normal_baseline_control_seed06.csv,-1,-1,Control: untouched real normal window from holdout test files (label=0)
+normal_baseline,control,7,data/test/scenarios/normal_baseline_control_seed07.csv,-1,-1,Control: untouched real normal window from holdout test files (label=0)
+normal_baseline,control,8,data/test/scenarios/normal_baseline_control_seed08.csv,-1,-1,Control: untouched real normal window from holdout test files (label=0)
+normal_baseline,control,9,data/test/scenarios/normal_baseline_control_seed09.csv,-1,-1,Control: untouched real normal window from holdout test files (label=0)
+normal_baseline,control,10,data/test/scenarios/normal_baseline_control_seed10.csv,-1,-1,Control: untouched real normal window from holdout test files (label=0)
+normal_baseline,control,11,data/test/scenarios/normal_baseline_control_seed11.csv,-1,-1,Control: untouched real normal window from holdout test files (label=0)
+normal_baseline,control,12,data/test/scenarios/normal_baseline_control_seed12.csv,-1,-1,Control: untouched real normal window from holdout test files (label=0)
+normal_baseline,control,13,data/test/scenarios/normal_baseline_control_seed13.csv,-1,-1,Control: untouched real normal window from holdout test files (label=0)
+normal_baseline,control,14,data/test/scenarios/normal_baseline_control_seed14.csv,-1,-1,Control: untouched real normal window from holdout test files (label=0)
+normal_baseline,control,15,data/test/scenarios/normal_baseline_control_seed15.csv,-1,-1,Control: untouched real normal window from holdout test files (label=0)
+normal_baseline,control,16,data/test/scenarios/normal_baseline_control_seed16.csv,-1,-1,Control: untouched real normal window from holdout test files (label=0)
+normal_baseline,control,17,data/test/scenarios/normal_baseline_control_seed17.csv,-1,-1,Control: untouched real normal window from holdout test files (label=0)
+normal_baseline,control,18,data/test/scenarios/normal_baseline_control_seed18.csv,-1,-1,Control: untouched real normal window from holdout test files (label=0)
+normal_baseline,control,19,data/test/scenarios/normal_baseline_control_seed19.csv,-1,-1,Control: untouched real normal window from holdout test files (label=0)

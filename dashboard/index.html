@@ -697,7 +697,39 @@
       });
 
       window.addEventListener("resize", drawChart);
-      renderState();
+
+      // Auto-load a CSV when opened as: index.html?csv=../results/deck/sim_log.csv&autoplay=1&speed=50
+      const params = new URLSearchParams(window.location.search);
+      const csvParam = params.get("csv");
+      if (csvParam) {
+        fetch(csvParam)
+          .then((r) => {
+            if (!r.ok) throw new Error(`HTTP ${r.status} loading ${csvParam}`);
+            return r.text();
+          })
+          .then((text) => {
+            stopPlayback();
+            rows = parseCsv(text);
+            cursor = 0;
+            scrubber.min = 0;
+            scrubber.max = Math.max(0, rows.length - 1);
+            scrubber.disabled = false;
+            playBtn.disabled = false;
+            stepBtn.disabled = false;
+            resetBtn.disabled = false;
+            fileInfo.textContent = `Loaded ${csvParam} (${rows.length} readings)`;
+            const speedParam = params.get("speed");
+            if (speedParam) speedSelect.value = speedParam;
+            renderState();
+            if (params.get("autoplay") === "1") startPlayback();
+          })
+          .catch((err) => {
+            fileInfo.textContent = `Auto-load error: ${err.message}`;
+            renderState();
+          });
+      } else {
+        renderState();
+      }
     })();
   </script>
 </body>
